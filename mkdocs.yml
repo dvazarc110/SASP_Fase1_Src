@@ -1,0 +1,9 @@
+site_name: SASP Fase 1 Daniel Vázquez Arce
+
+nav:
+  - Home: index.md
+  - ODS: ods.md
+  - Reflexiones: reflexiones.md
+
+theme: material
+language: es
