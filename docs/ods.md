@@ -52,7 +52,7 @@ La comunidad internacional (World Bank, UNESCO) considera la tecnología como he
 ## Problemas, impactos y soluciones tecnológicas
 
 | Problema / reto | Impacto (social/ambiental) | Soluciones tecnológicas |
-|---|---:|---|
+|:---|:---|:---|
 | Desigualdad de acceso (brechas rural/urbana, género, pobreza) | Exclusión educativa, perpetúa pobreza y desigualdad | Conectividad comunitaria, dispositivos subvencionados, contenido offline, plataformas multilenguaje.  |
 | Baja calidad del aprendizaje y falta de docentes capacitados | Bajo rendimiento, menor empleabilidad | Plataformas adaptativas, formación docente online (blended), recursos interactivos y evaluación digital.  |
 | Interrupciones por clima y conflicto | Cierres escolares, pérdida de años de aprendizaje | Contenido por radio/TV, plataformas con modo offline, backups en la nube, sistemas de alerta y continuidad educativa.  |
